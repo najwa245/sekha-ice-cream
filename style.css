@@ -1,0 +1,281 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background untuk seluruh halaman */
+body {
+    body {
+    background: url("https://i.imgur.com/0k9gk3N.png") repeat;
+    background-size: 150px; /* ukuran gambar es krim */
+    color: #333;
+
+    /* animasi bergerak */
+    animation: bgMove 20s linear infinite;
+}
+
+/* Keyframes animasi background */
+@keyframes bgMove {
+    0% {
+        background-position: 0 0;
+    }
+    100% {
+        background-position: 1000px 0; /* geser horizontal */
+    }
+}
+
+}
+
+/* NAVBAR */
+header {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffb6d9;
+    position: fixed;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+}
+.logo span {
+    color: #ff0066;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #fff;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff0066;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("https://i.imgur.com/YoG9ckL.jpeg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 80px;
+}
+.hero {
+    height: 100vh;
+    background: url("https://i.imgur.com/YoG9ckL.jpeg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 80px;
+}
+
+
+
+.hero-text h2 {
+    font-size: 40px;
+    color: #ebbbce;
+}
+.hero-text p {
+    margin: 10px 0;
+    font-size: 20px;
+}
+.btn {
+    margin-top: 15px;
+    padding: 10px 25px;
+    background: #f7c0d6;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+}
+.btn:hover {
+    background: #e0a1bc;
+}
+
+/* SECTION TITLE */
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #eca5c2;
+}
+
+/* MENU */
+.menu {
+    padding: 80px 50px;
+}
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.menu-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.menu-card img {
+    width: 100px;
+    height: 100px;    
+}
+/* Animasi mengambang untuk menu-card image */
+.menu-card img {
+    width: 100%;
+    max-width: 120px; /* ukuran maksimal */
+    height: auto;
+    margin-bottom: 10px;
+
+    /* Animasi float terus-menerus */
+    animation: float 3s ease-in-out infinite;
+
+    /* Transisi untuk hover */
+    transition: transform 0.5s ease;
+}
+
+/* Hover effect: gambar naik sedikit dan membesar */
+.menu-card img:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+/* Keyframes untuk animasi float */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+/* REVIEW */
+.review {
+    padding: 70px 50px;
+}
+.review-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+.review-card {
+    background: #ffe2f1;
+    padding: 20px;
+    border-radius: 10px;
+    width: 260px;
+}
+
+/* ABOUT */
+.about {
+    padding: 80px 50px;
+    text-align: center;
+    font-size: 20px;
+}
+
+/* CONTACT */
+.contact {
+    padding: 80px 50px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ffb6d9;
+    margin-top: 40px;
+    color: #fff;
+}
+
+
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+
+/* --- Untuk HP (max-width: 768px) --- */
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 80vh;
+        padding: 120px 20px 20px;
+    }
+
+    .hero-text h2 {
+        font-size: 28px;
+    }
+
+    .menu-container,
+    .review-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-card,
+    .review-card {
+        width: 90%;
+        max-width: 320px;
+    }
+}
+
+/* --- HP kecil (max-width: 480px) --- */
+@media (max-width: 480px) {
+    nav ul li a {
+        font-size: 12px;
+    }
+    .hero-text h2 {
+        font-size: 22px;
+    }
+    .menu-card img {
+        width: 80px;
+    }
+    .section-title {
+        font-size: 24px;
+    }
+}
+/* Tombol WhatsApp */
+.wa-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #25D366;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.wa-btn:hover {
+    background: #1ebe5d;
+}
